@@ -1,6 +1,6 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty) [![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=diddybluds&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
 
-<br><p align="center"><img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8eb56861-1aa9-4dfa-8a8e-902cb279a769" />
+<div align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/216a39f8-04af-4e80-a861-2bfb0f4492e6" />
 
 <br><p align="center">
 
