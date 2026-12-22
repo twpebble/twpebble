@@ -1,6 +1,7 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
 
-<div align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/216a39f8-04af-4e80-a861-2bfb0f4492e6" />
+<div align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6c41fc96-9158-4521-a2d3-45fb0796e57f" />
+
 
 <br><p align="center">[atabook](https://prreli.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@prreli)
 
@@ -8,6 +9,10 @@
  
 <div align="center"> elliot　or　pebble　&　jessie if close
 <div align="center"> he　/　him　｡　they　/　them
+ 
+<br><p align="center">
+ 
+<div align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1c2e1039-4b79-432c-bf5f-c67eb9167ea0" />
 
 <br><p align="center">
 
@@ -31,3 +36,4 @@ pedos + zoos + groomers
 <div align="center"> boundary breakers
 <div align="center"> if you have beef with anyone I'm friends with
 <div align="center"> rae/raeby or bea/daniel
+
