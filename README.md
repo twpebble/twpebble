@@ -8,8 +8,8 @@
 
 <br><p align="center">
  
-<div align="center"> emma　or　gourdy　&　jessie if close
-<div align="center"> she　/　her　｡　they　/　them
+<div align="center"> kovu　or　gourdy　&　jessie if close
+<div align="center"> she　/　him　｡　they　/　them
  
 <br><p align="center">
 
