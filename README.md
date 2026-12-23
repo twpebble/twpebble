@@ -1,14 +1,15 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
 
-<div align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/550c93c0-a08e-4d5c-b110-29c9e3395ac7" />
+<div align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/6e21d406-39a0-4b16-8e21-b32d0f2787ad" />
 
 
-<br><p align="center">[atabook](https://prreli.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@prreli)
+
+<br><p align="center">[atabook](https://prreli.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul)
 
 <br><p align="center">
  
-<div align="center"> elliot　or　pebble　&　jessie if close
-<div align="center"> he　/　him　｡　they　/　them
+<div align="center"> emma　or　gourdy　&　jessie if close
+<div align="center"> she　/　her　｡　they　/　them
  
 <br><p align="center">
 
