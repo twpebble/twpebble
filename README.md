@@ -4,7 +4,7 @@
 
 
 
-<br><p align="center">[atabook](https://prreli.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul)
+<br><p align="center">[atabook](https://cutee.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul)
 
 <br><p align="center">
  
