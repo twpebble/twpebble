@@ -1,6 +1,6 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
 
-<div align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/6e21d406-39a0-4b16-8e21-b32d0f2787ad" />
+<div align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6e21d406-39a0-4b16-8e21-b32d0f2787ad" />
 
 
 
@@ -8,8 +8,8 @@
 
 <br><p align="center">
  
-<div align="center"> kovu　or　gourdy　&　jessie if close
-<div align="center"> she　/　him　｡　they　/　them
+<div align="center"> kovu　or　gourdy
+<div align="center"> do not copy or inspo
  
 <br><p align="center">
 
@@ -24,9 +24,8 @@
 <details>
 <summary>  &nbsp;&nbsp;   byi </summary><br>
 <div align="center"> always iwec, I'm diagnosed with major depression and anxiety. 
-<div align="center"> I can be a bitch sometimes but I'm never really serious so lmk if I make you uncomfortable because I cannot read your mind
-<div align="center">
-if you're gonna stay quiet about ur boundaries then make me out to be the bad guy for not knowing just don't even try to befriend me
+<div align="center"> I can be a bitch sometimes but I'm never really serious
+<div align="center"> be clear about boundaries
 <div align="center">
 </p>
 </details>
@@ -34,9 +33,7 @@ if you're gonna stay quiet about ur boundaries then make me out to be the bad gu
 <summary>  &nbsp;&nbsp;   dni </summary><br>
 pedos + zoos + groomers
 <div align="center"> ponytown drama
-<div align="center"> my past drama
 <div align="center"> pro + dark shippers
 <div align="center"> boundary breakers
 <div align="center"> if you have beef with anyone I'm friends with
-<div align="center"> rae/raeby or bea/daniel
 
