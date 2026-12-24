@@ -8,7 +8,7 @@
 
 <br><p align="center">
  
-<div align="center"> kovu　or　gourdy
+<div align="center"> jessie　or　gourdy
 <div align="center"> do not copy or inspo
  
 <br><p align="center">
