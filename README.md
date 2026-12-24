@@ -13,8 +13,7 @@
  
 <br><p align="center">
 
-<div align="center"><img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/038547f7-9f70-46b9-9ea8-560591bae875" />
-
+<div align="center"><img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/b460695a-c4e0-410a-a6fc-2ccd45a08d82" />
 
 
 <br><p align="center">
@@ -25,7 +24,6 @@
 <summary>  &nbsp;&nbsp;   byi </summary><br>
 <div align="center"> always iwec, im diagnosed with major depression and anxiety. 
 <div align="center"> i can be a bitch sometimes but im never really serious
-<div align="center"> be clear about boundaries
 <div align="center">
 </p>
 </details>
@@ -33,7 +31,6 @@
 <summary>  &nbsp;&nbsp;   dni </summary><br>
 pedos + zoos + groomers
 <div align="center"> ponytown drama
-<div align="center"> pro + dark shippers
 <div align="center"> boundary breakers
 <div align="center"> if you have beef with anyone im friends with
 
