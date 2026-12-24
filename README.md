@@ -23,8 +23,8 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp;   byi </summary><br>
-<div align="center"> always iwec, I'm diagnosed with major depression and anxiety. 
-<div align="center"> I can be a bitch sometimes but I'm never really serious
+<div align="center"> always iwec, im diagnosed with major depression and anxiety. 
+<div align="center"> i can be a bitch sometimes but im never really serious
 <div align="center"> be clear about boundaries
 <div align="center">
 </p>
@@ -35,5 +35,5 @@ pedos + zoos + groomers
 <div align="center"> ponytown drama
 <div align="center"> pro + dark shippers
 <div align="center"> boundary breakers
-<div align="center"> if you have beef with anyone I'm friends with
+<div align="center"> if you have beef with anyone im friends with
 
