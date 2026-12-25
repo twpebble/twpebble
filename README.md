@@ -8,7 +8,7 @@
 
 <br><p align="center">
  
-<div align="center"> jessie　or　jay
+<div align="center"> jessie　or　jesse
 <div align="center"> do not copy or inspo
  
 <br><p align="center">
