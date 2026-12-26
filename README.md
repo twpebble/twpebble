@@ -1,6 +1,7 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
 
-<div align="center"><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/6e21d406-39a0-4b16-8e21-b32d0f2787ad" />
+<div align="center"><img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/20c43cb8-c8b9-4eb9-86e2-bd50cfc53e24" />
+
 
 
 
@@ -22,9 +23,8 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp;   byi </summary><br>
-<div align="center"> always iwec, im diagnosed with major depression and anxiety. 
+<div align="center"> always iwec, im very shy & anxious 
 <div align="center"> i can be a bitch sometimes but im never really serious
-<div align="center">
 </p>
 </details>
 <details>
