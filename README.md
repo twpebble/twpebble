@@ -5,7 +5,7 @@
 
 
 
-<br><p align="center">[atabook](https://pumpkinpatch.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul)
+<br><p align="center">[atabook](https://pumpkinpatch.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul) ｡ [strawpage](https://cutiiee.straw.page/)
 
 <br><p align="center">
  
