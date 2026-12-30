@@ -10,11 +10,7 @@
 
 <br><p align="center">
  
-<div align="center"> jessie　or　jesse
 <div align="center"> do not copy or inspo
  
-<br><p align="center">
-
-<div align="center"><img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/b460695a-c4e0-410a-a6fc-2ccd45a08d82" />
 
 
