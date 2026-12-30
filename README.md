@@ -6,8 +6,7 @@
 
 
 
-<br><p align="center">[atabook](https://sweetheaart.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul) ｡ [strawpage](https://cutiiee.straw.page/)
-
+<br><p align="center">[atabook](https://sweetheaart.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@emptysoul)
 <br><p align="center">
  
 <div align="center"> do not copy or inspo
